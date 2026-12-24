@@ -1,0 +1,6 @@
+{
+  "name": "JOE AI AGENT",
+  "description": "Your Personal Intelligent Assistant — Bilingual Burmese and English AI chat powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
